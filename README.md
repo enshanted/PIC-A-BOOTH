@@ -225,33 +225,9 @@ PIC-A-BOOTH/
     └── ourstory.jpeg
 ```
 
----
-
-## 08. Project status
-
-Currently in beta development.
-
-- [x] Photobooth interface
-- [x] Photostrip customization
-- [x] Animated video generation
-- [x] Local storage integration
-- [x] Email authentication
-- [x] Cloud storage integration
-- [x] Personalized albums
-- [x] Memory lane
-- [ ] Comprehensive browser compatibility testing
-- [ ] Account privacy and security testing
-- [ ] Further performance optimization
-
----
-
-## 09. Developer
+## 08. Developer
 
 <div align="center">
-
-### shannalyn — enshanted
-
-Computer Science Student & Developer
 
 [![GitHub](https://img.shields.io/badge/GitHub-enshanted-400101?style=for-the-badge&logo=github&logoColor=F5E9DC)](https://github.com/enshanted)
 
@@ -259,10 +235,5 @@ Computer Science Student & Developer
 
 ---
 
-*Because no matter how busy life gets,
-there should always be a little time
-to capture the moments that matter.*
-
-♡ 
 
 </div>
