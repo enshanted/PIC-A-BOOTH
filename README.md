@@ -14,7 +14,7 @@ little moments into lasting memories.
 ![Supabase](https://img.shields.io/badge/Supabase-400101?style=for-the-badge&logo=supabase&logoColor=F5E9DC)
 ![Netlify](https://img.shields.io/badge/Netlify-400101?style=for-the-badge&logo=netlify&logoColor=F5E9DC)
 
-[![Visit Pic-a-Booth](https://img.shields.io/badge/Visit_Pic--a--Booth!-F5E9DC?style=for-the-badge&logoColor=400101)]([https://pic-a-booth091508.netlify.app])
+[![Visit Pic-a-Booth](https://img.shields.io/badge/Visit_Pic--a--Booth!-F5E9DC?style=for-the-badge&logoColor=400101)](https://pic-a-booth091508.netlify.app)
 
 </div>
 
