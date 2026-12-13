@@ -32,6 +32,8 @@ to personalize their photostrips, create albums,
 record animated memories, and write little stories
 behind every photograph.
 
+---
+
 ## 02. Behind the booth
 
 ### Why Pic-a-Booth?
